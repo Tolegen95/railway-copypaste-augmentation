@@ -6,6 +6,8 @@ import pandas as pd
 from scipy import stats
 
 
+import utils.transport
+import utils.session
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--results", default="full_reviewer_experiments/results.csv")
